@@ -1,0 +1,16 @@
+name: temper
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.5
+  - ipykernel=7.4.0
+  - numpy=1.26.4
+  - pandas=3.0.6
+  - geopandas=1.1.4
+  - pyproj=3.7.2
+  - pysheds=0.5
+  - chardet=7.7.0
+  - requests=2.34.2
+  - matplotlib=3.10.9
+  - basemap=2.0.0
+  - plotly=7.2.0

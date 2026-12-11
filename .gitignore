@@ -1,0 +1,16 @@
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
+*.cpg
+*.dbf
+*.prj
+*.qmd
+*.shp
+*.shx
+*.tif
+*.nc
+*.gif
+
+/data/*
+/output/*

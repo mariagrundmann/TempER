@@ -14,8 +14,8 @@ The repository contains the following directories:
 ├── data/
 │   ├── raw/
 │   │   ├── meteorology/
-│   │   └── timeseries/    # Water temperature and discharge time series
-│   │       └── temperature_water/
+│   │   └── timeseries/    
+│   │       └── temperature_water/ # Water temperature and discharge time series still mixed at this point
 │   │           ├── AT/
 │   │           └── BE/
 │   ├── interim/
@@ -25,10 +25,10 @@ The repository contains the following directories:
 │   │       └── temperature_water/
 │   │           ├── AT/
 │   │           └── BE/
-│   ├── processed/
+│   ├── processed/ # Processed data in the same format as in the initial dataset
 │   │   ├── timeseries/
 │   │   └── attributes/
-│   ├── temper/
+│   ├── temper/ # Initial dataset
 │   │   ├── attributes/
 │   │   └── timeseries/
 │   │       └── temperature_water/
@@ -52,5 +52,4 @@ Downloaded filenames are retained to simplify updating the dataset later.
 
 ## Citation
 
-To use the data, cite both the dataset and the associated publication. Also cite the original source datasets used to compile TempER. 
-
+To use the data, cite both the dataset (10.5281/zenodo.21647368) and the associated publication (doi: ). Also cite the original source datasets used to compile TempER. 

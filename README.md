@@ -1,4 +1,4 @@
-# TempER
+# TempER: A Catalogue and Dataset of Temperatures in European Rivers
 
 This repository contains the code used to derive the TempER dataset. It covers processing raw water temperature and discharge data and extracting catchment and station attributes.
 
@@ -17,14 +17,14 @@ The repository contains the following directories:
 │   │   └── timeseries/    
 │   │       └── temperature_water/ # Water temperature and discharge time series still mixed at this point
 │   │           ├── AT/
-│   │           └── BE/
+│   │           └── BE/ [...]
 │   ├── interim/
 │   │   ├── meta/
 │   │   └── timeseries/
 │   │       ├── discharge/
 │   │       └── temperature_water/
 │   │           ├── AT/
-│   │           └── BE/
+│   │           └── BE/ [...]
 │   ├── processed/ # Processed data in the same format as in the initial dataset
 │   │   ├── timeseries/
 │   │   └── attributes/
@@ -37,9 +37,11 @@ The repository contains the following directories:
 └── environments/          # Environment configuration files
 ```
 
-Data are available from Zenodo or directly from the providers listed in `data/temper/catalog/TempER_Catalog.xlsx`.
+Data are available from Zenodo (10.5281/zenodo.21647368) or directly from the providers listed in `data/temper/catalog/TempER_Catalog.xlsx`.
 
-In the TempER dataset published on Zenodo, the `processed` directory is named `temper` to prevent newly processed data from overwriting the initially published dataset.
+In the TempER dataset published on Zenodo (10.5281/zenodo.21647368), the `processed` directory is named `temper` to prevent newly processed data from overwriting the initially published dataset.
+
+
 
 ## Using TempER
 
@@ -53,3 +55,7 @@ Downloaded filenames are retained to simplify updating the dataset later.
 ## Citation
 
 To use the data, cite both the dataset (10.5281/zenodo.21647368) and the associated publication (doi: ). Also cite the original source datasets used to compile TempER. 
+
+Grundmann, M., Heubi, C., Chartier-Rescan, C., Frank, C., Bruno, G., van Hamel, A., Astagneau, P., Brunner, M. (2026). A Catalogue and Dataset of Temperatures in European Rivers: TempER (0.1). [Data set]. https://doi.org/10.5281/zenodo.21647368 (2026)
+
+Further, to use the code, cite the code repository on Zenodo (10.5281/zenodo.21699517) and link to the github repository for updates in the code: https://github.com/mariagrundmann/TempER

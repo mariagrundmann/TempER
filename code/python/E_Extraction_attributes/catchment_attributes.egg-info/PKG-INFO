@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: catchment-attributes
+Version: 0.1.0
+Summary: Calculating catchment attributes for the TempER dataset.
+Author: Corinna Frank

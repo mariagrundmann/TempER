@@ -1,0 +1,9 @@
+[project]
+name = "catchment-attributes"
+version = "0.1.0"
+authors = [{name = "Corinna Frank"}]
+description = "Calculating catchment attributes for the TempER dataset."
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["catchment_attributes"]
